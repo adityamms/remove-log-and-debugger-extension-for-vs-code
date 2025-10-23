@@ -5,7 +5,8 @@ A simple VS Code extension that automatically **removes all `console.log`, `cons
 ---
 
 
-![Demo](demo.gif)
+![Demo](https://raw.githubusercontent.com/adityamms/remove-log-and-debugger-extension-for-vs-code/main/demo.gif)
+
 
 ## ✨ Features
 
