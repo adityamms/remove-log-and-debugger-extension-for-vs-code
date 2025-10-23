@@ -1,0 +1,22 @@
+ {
+  "name": "remove-log-and-debugger",
+  "displayName": "Remove Log and Debugger",
+  "description": "Remove all console.log, print, and debug lines from your codebase with one command.",
+  "version": "0.0.1",
+  "publisher": "Adityamarzukmulyosaputra",
+   "icon": "bug_vector.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": ["onCommand:cleanLogs.runCleanup"],
+  "contributes": {
+    "commands": [
+      {
+        "command": "cleanLogs.runCleanup",
+        "title": "Clean Logs and Debugger Statements"
+      }
+    ]
+  }
+}
+
